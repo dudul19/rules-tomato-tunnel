@@ -14,43 +14,46 @@ works in any Clash-compatible client.
 | Name | File | What is in it | Entries | Use it as |
 |---|---|---|---|---|
 | Direct | [`direct.yaml`](rules/direct.yaml) | LAN and local addresses | 14 | Direct |
-| Bank | [`bank.yaml`](rules/bank.yaml) | Banks and e-wallets | 68 | Bank |
-| Ads | [`adblock.yaml`](rules/adblock.yaml) | oisd big plus extra ad domains | ~224k | Block |
-| Reject | [`reject.yaml`](rules/reject.yaml) | Trackers and ads | ~600 | Block |
-| Lainnya | [`lainnya.yaml`](rules/lainnya.yaml) | AI, meetings, marketplaces, updates | 170 | Lainnya |
-| Sosmed | [`sosmed.yaml`](rules/sosmed.yaml) | Social media and chat | 245 | Sosmed |
-| Streaming | [`streaming.yaml`](rules/streaming.yaml) | Streaming and video | 361 | Streaming |
-| Games | [`games.yaml`](rules/games.yaml) | Online games | ~1.8k | Games |
+| Bank | [`bank.yaml`](rules/bank.yaml) | Banks, e-wallets, paylater, investing, local services | ~100 | group Bank |
+| Block | [`block.yaml`](rules/block.yaml) | Ads and trackers (oisd big plus extras) | ~225k | Block |
+| Streaming | [`streaming.yaml`](rules/streaming.yaml) | YouTube, Netflix, TikTok, Spotify, live and video apps | ~400 | group Streaming |
+| Games | [`games.yaml`](rules/games.yaml) | Online games | ~1.6k | group Games |
+
+Everything else goes through the tunnel, so there is no list for it.
 
 Links for Rule-sets:
 
 ```
 https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/direct.yaml
 https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/bank.yaml
-https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/adblock.yaml
-https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/reject.yaml
-https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/lainnya.yaml
-https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/sosmed.yaml
+https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/block.yaml
 https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/streaming.yaml
 https://raw.githubusercontent.com/dudul19/rules-tomato-tunnel/main/rules/games.yaml
 ```
 
-Ads uses about 19 MB of RAM on the router. On a router with little RAM, leave it
-out and keep Reject.
+Block uses about 5 MB of RAM on the router.
 
 ## Use in Tomato Tunnel
 
 1. **Settings › Rules › Rule-sets › Add rule-set**: add each list with the Name
    from the table and its link.
 2. **Import Clash rules…**: paste [`tomato-tunnel.yaml`](tomato-tunnel.yaml).
-   Set each group to **Keep as group** (Bank, Lainnya, Sosmed, Streaming, Games,
-   Umum). DIRECT becomes Direct and REJECT becomes Block.
-3. **Groups**: edit each group and tick the accounts it may use.
+   Set Bank, Streaming and Games to **Keep as group**. DIRECT becomes Direct,
+   REJECT becomes Block and Tunnel stays Tunnel.
+3. **Groups**:
+   - Bank: Tunnel and Direct. Pick Direct when a bank app refuses the VPN.
+   - Streaming: the accounts you want for video.
+   - Games: type Fastest with your accounts, so the lowest ping is used.
 4. **Routing** = Rule, then **Save & Apply**.
 
-Order matters: the first match wins. Direct is first so the router and LAN
-never go through the tunnel. Bank comes before Ads so no bank site is blocked by
-mistake.
+| Order | Rule | Why |
+|---|---|---|
+| 1 | Direct | The router and LAN never go through the tunnel |
+| 2 | Bank | Comes before Block, so no bank site is blocked by mistake |
+| 3 | Block | Ads and trackers are refused |
+| 4 | Streaming | Video on its own account |
+| 5 | Games | Games on the fastest account |
+| – | Everything else | Tunnel |
 
 ## Credits
 

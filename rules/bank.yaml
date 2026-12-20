@@ -1,6 +1,5 @@
-# Bank + E-Wallet
+# Bank, e-wallet, investasi & layanan lokal
 payload:
-# ---- dari bank.yaml ----
 # Jenius / BTPN
   - DOMAIN-KEYWORD,app.btpn
   - DOMAIN-KEYWORD,jenius-assets.jenius
@@ -56,7 +55,6 @@ payload:
   - DOMAIN-SUFFIX,ac.id
   - DOMAIN-SUFFIX,sch.id
   - DOMAIN-SUFFIX,pln.co.id
-# ---- dari ewallet.yaml ----
 # DANA
   - DOMAIN-SUFFIX,dana.id
   - DOMAIN,danaindonesia.app.link
@@ -112,3 +110,45 @@ payload:
   - DOMAIN-KEYWORD,frd.shopee
   - DOMAIN-SUFFIX,shp.ee
   - DOMAIN-SUFFIX,app.appsflyer.com
+
+# Bank lain
+  - DOMAIN-SUFFIX,ocbc.id
+  - DOMAIN-SUFFIX,maybank.co.id
+  - DOMAIN-SUFFIX,uob.co.id
+  - DOMAIN-SUFFIX,bankmega.com
+  - DOMAIN-SUFFIX,bankbjb.co.id
+  - DOMAIN-SUFFIX,bankdki.co.id
+  - DOMAIN-SUFFIX,bankjatim.co.id
+  - DOMAIN-SUFFIX,superbank.id
+  - DOMAIN-SUFFIX,krom.id
+  - DOMAIN-SUFFIX,bankraya.co.id
+  - DOMAIN-SUFFIX,hibank.co.id
+  - DOMAIN-SUFFIX,nobubank.com
+  - DOMAIN-SUFFIX,dbs.id
+  - DOMAIN-SUFFIX,panin.co.id
+  - DOMAIN-SUFFIX,banksinarmas.com
+  - DOMAIN-SUFFIX,bankmuamalat.co.id
+  - DOMAIN-SUFFIX,pegadaian.co.id
+
+# Investasi & kripto
+  - DOMAIN-SUFFIX,bibit.id
+  - DOMAIN-SUFFIX,ajaib.co.id
+  - DOMAIN-SUFFIX,stockbit.com
+  - DOMAIN-SUFFIX,pluang.com
+  - DOMAIN-SUFFIX,bareksa.com
+  - DOMAIN-SUFFIX,pintu.co.id
+  - DOMAIN-SUFFIX,indodax.com
+  - DOMAIN-SUFFIX,tokocrypto.com
+
+# Paylater & pembiayaan
+  - DOMAIN-SUFFIX,atome.id
+  - DOMAIN-SUFFIX,indodana.id
+  - DOMAIN-SUFFIX,homecredit.co.id
+  - DOMAIN-SUFFIX,adira.co.id
+
+# Dompet digital & pembayaran
+  - DOMAIN-SUFFIX,astrapay.com
+  - DOMAIN-SUFFIX,isaku.co.id
+  - DOMAIN-SUFFIX,doku.com
+  - DOMAIN-SUFFIX,midtrans.com
+  - DOMAIN-SUFFIX,xendit.co

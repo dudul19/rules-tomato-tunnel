@@ -1,10 +1,7 @@
 rules:
   - RULE-SET,Direct,DIRECT
   - RULE-SET,Bank,Bank
-  - RULE-SET,Ads,REJECT
-  - RULE-SET,Reject,REJECT
-  - RULE-SET,Lainnya,Lainnya
-  - RULE-SET,Sosmed,Sosmed
+  - RULE-SET,Block,REJECT
   - RULE-SET,Streaming,Streaming
   - RULE-SET,Games,Games
-  - MATCH,Umum
+  - MATCH,Tunnel
