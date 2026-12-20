@@ -41,9 +41,12 @@ Block uses about 5 MB of RAM on the router.
    Set Bank, Streaming and Games to **Keep as group**. DIRECT becomes Direct,
    REJECT becomes Block and Tunnel stays Tunnel.
 3. **Groups**:
-   - Bank: Tunnel and Direct. Pick Direct when a bank app refuses the VPN.
-   - Streaming: the accounts you want for video.
-   - Games: type Fastest with your accounts, so the lowest ping is used.
+   - Add **Best Ping** first: type Fastest with your accounts. It always uses
+     the account with the lowest ping.
+   - Bank, Streaming and Games: type Select with Tunnel, Best Ping, your
+     accounts and Direct, so each one can be switched in Zashboard.
+   - Suggested picks: Bank = Tunnel (Direct when a bank app refuses the VPN),
+     Streaming = the account you want for video, Games = Best Ping.
 4. **Routing** = Rule, then **Save & Apply**.
 
 | Order | Rule | Why |
@@ -52,12 +55,12 @@ Block uses about 5 MB of RAM on the router.
 | 2 | Bank | Comes before Block, so no bank site is blocked by mistake |
 | 3 | Block | Ads and trackers are refused |
 | 4 | Streaming | Video on its own account |
-| 5 | Games | Games on the fastest account |
+| 5 | Games | Games through Best Ping, or any account you pick |
 | – | Everything else | Tunnel |
 
 ## Credits
 
-- Ads includes the [oisd](https://oisd.nl) big list (GPL-3.0).
+- Block includes the [oisd](https://oisd.nl) big list (GPL-3.0).
 
 ## License
 
