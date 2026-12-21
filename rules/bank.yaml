@@ -129,6 +129,110 @@ payload:
   - DOMAIN-SUFFIX,banksinarmas.com
   - DOMAIN-SUFFIX,bankmuamalat.co.id
   - DOMAIN-SUFFIX,pegadaian.co.id
+  - DOMAIN-SUFFIX,bjbsyariah.co.id
+  - DOMAIN-SUFFIX,megasyariah.co.id
+  - DOMAIN-SUFFIX,btpnsyariah.com
+  - DOMAIN-SUFFIX,hsbc.co.id
+  - DOMAIN-SUFFIX,citibank.co.id
+  - DOMAIN-SUFFIX,mncbank.co.id
+  - DOMAIN-SUFFIX,motionbank.id
+  - DOMAIN-SUFFIX,victoriabank.co.id
+  - DOMAIN-SUFFIX,bankindex.co.id
+  - DOMAIN-SUFFIX,bankcapital.co.id
+  - DOMAIN-SUFFIX,jtrustbank.co.id
+  - DOMAIN-SUFFIX,kbbank.co.id
+  - DOMAIN-SUFFIX,bankina.co.id
+  - DOMAIN-SUFFIX,bankmayapada.com
+  - DOMAIN-SUFFIX,bankwoorisaudara.com
+  - DOMAIN-SUFFIX,qnb.co.id
+  - DOMAIN-SUFFIX,arthagraha.com
+  - DOMAIN-SUFFIX,aladinbank.id
+  - DOMAIN-SUFFIX,banksaqu.co.id
+  - DOMAIN-SUFFIX,hanabank.co.id
+  - DOMAIN-SUFFIX,linebank.co.id
+  - DOMAIN-SUFFIX,bankmestika.co.id
+  - DOMAIN-SUFFIX,okbank.co.id
+  - DOMAIN-SUFFIX,bankmas.co.id
+  - DOMAIN-SUFFIX,amarbank.co.id
+  - DOMAIN-SUFFIX,tunaiku.com
+  - DOMAIN-SUFFIX,shinhan.co.id
+  - DOMAIN-SUFFIX,tmrwbyuob.com
+  - DOMAIN-SUFFIX,posindonesia.co.id
+
+# Bank daerah (BPD)
+  - DOMAIN-SUFFIX,bankjateng.co.id
+  - DOMAIN-SUFFIX,bpddiy.co.id
+  - DOMAIN-SUFFIX,banksumut.co.id
+  - DOMAIN-SUFFIX,banknagari.co.id
+  - DOMAIN-SUFFIX,bankkalbar.co.id
+  - DOMAIN-SUFFIX,bankkalsel.co.id
+  - DOMAIN-SUFFIX,bankaltimtara.co.id
+  - DOMAIN-SUFFIX,banksulselbar.co.id
+  - DOMAIN-SUFFIX,bpdbali.co.id
+  - DOMAIN-SUFFIX,bankntbsyariah.co.id
+  - DOMAIN-SUFFIX,bankntt.co.id
+  - DOMAIN-SUFFIX,bankpapua.co.id
+  - DOMAIN-SUFFIX,brksyariah.co.id
+  - DOMAIN-SUFFIX,banksumselbabel.com
+  - DOMAIN-SUFFIX,banklampung.co.id
+  - DOMAIN-SUFFIX,bankaceh.co.id
+  - DOMAIN-SUFFIX,bankjambi.co.id
+  - DOMAIN-SUFFIX,bankbengkulu.co.id
+  - DOMAIN-SUFFIX,banksulutgo.co.id
+  - DOMAIN-SUFFIX,bankkalteng.co.id
+  - DOMAIN-SUFFIX,bankbanten.co.id
+  - DOMAIN-SUFFIX,bankmalukumalut.co.id
+  - DOMAIN-SUFFIX,banksultra.co.id
+  - DOMAIN-SUFFIX,banksulteng.co.id
+
+# Malaysia
+  - DOMAIN-SUFFIX,maybank2u.com.my
+  - DOMAIN-SUFFIX,maybank.com.my
+  - DOMAIN-SUFFIX,maybank.com
+  - DOMAIN-SUFFIX,cimb.com.my
+  - DOMAIN-SUFFIX,cimbclicks.com.my
+  - DOMAIN-SUFFIX,cimb.com
+  - DOMAIN-SUFFIX,publicbank.com.my
+  - DOMAIN-SUFFIX,pbebank.com
+  - DOMAIN-SUFFIX,rhbgroup.com
+  - DOMAIN-SUFFIX,rhb.com.my
+  - DOMAIN-SUFFIX,hlb.com.my
+  - DOMAIN-SUFFIX,ambank.com.my
+  - DOMAIN-SUFFIX,ambankgroup.com
+  - DOMAIN-SUFFIX,bankislam.com
+  - DOMAIN-SUFFIX,bankislam.com.my
+  - DOMAIN-SUFFIX,bankrakyat.com.my
+  - DOMAIN-SUFFIX,mybsn.com.my
+  - DOMAIN-SUFFIX,bsn.com.my
+  - DOMAIN-SUFFIX,affinalways.com
+  - DOMAIN-SUFFIX,alliancebank.com.my
+  - DOMAIN-SUFFIX,muamalat.com.my
+  - DOMAIN-SUFFIX,agrobank.com.my
+  - DOMAIN-SUFFIX,ocbc.com.my
+  - DOMAIN-SUFFIX,uob.com.my
+  - DOMAIN-SUFFIX,hsbc.com.my
+  - DOMAIN-SUFFIX,hsbcamanah.com.my
+  - DOMAIN-SUFFIX,sc.com.my
+  - DOMAIN-SUFFIX,standardchartered.com.my
+  - DOMAIN-SUFFIX,citibank.com.my
+  - DOMAIN-SUFFIX,alrajhibank.com.my
+  - DOMAIN-SUFFIX,mbsbbank.com
+  - DOMAIN-SUFFIX,gxbank.my
+  - DOMAIN-SUFFIX,aeonbank.com.my
+  - DOMAIN-SUFFIX,boostbank.my
+  - DOMAIN-SUFFIX,kenanga.com.my
+  - DOMAIN-SUFFIX,rakutentrade.my
+  - DOMAIN-SUFFIX,stashaway.my
+# Malaysia e-wallet & pembayaran
+  - DOMAIN-SUFFIX,tngdigital.com.my
+  - DOMAIN-SUFFIX,touchngo.com.my
+  - DOMAIN-SUFFIX,myboost.com.my
+  - DOMAIN-SUFFIX,myboost.co
+  - DOMAIN-SUFFIX,bigpayme.com
+  - DOMAIN-SUFFIX,setel.com
+  - DOMAIN-SUFFIX,duitnow.my
+  - DOMAIN-SUFFIX,paynet.my
+  - DOMAIN-SUFFIX,mepsfpx.com.my
 
 # Investasi & kripto
   - DOMAIN-SUFFIX,bibit.id
@@ -139,12 +243,26 @@ payload:
   - DOMAIN-SUFFIX,pintu.co.id
   - DOMAIN-SUFFIX,indodax.com
   - DOMAIN-SUFFIX,tokocrypto.com
+  - DOMAIN-SUFFIX,indopremier.com
+  - DOMAIN-SUFFIX,miraeasset.co.id
+  - DOMAIN-SUFFIX,reku.id
+  - DOMAIN-SUFFIX,nanovest.io
+  - DOMAIN-SUFFIX,tanamduit.com
 
 # Paylater & pembiayaan
   - DOMAIN-SUFFIX,atome.id
   - DOMAIN-SUFFIX,indodana.id
   - DOMAIN-SUFFIX,homecredit.co.id
   - DOMAIN-SUFFIX,adira.co.id
+  - DOMAIN-SUFFIX,kreditpintar.com
+  - DOMAIN-SUFFIX,easycash.id
+  - DOMAIN-SUFFIX,adakami.id
+  - DOMAIN-SUFFIX,julo.co.id
+  - DOMAIN-SUFFIX,rupiahcepat.co.id
+  - DOMAIN-SUFFIX,bfi.co.id
+  - DOMAIN-SUFFIX,fifgroup.co.id
+  - DOMAIN-SUFFIX,amartha.com
+  - DOMAIN-SUFFIX,koinworks.com
 
 # Dompet digital & pembayaran
   - DOMAIN-SUFFIX,astrapay.com
@@ -152,3 +270,15 @@ payload:
   - DOMAIN-SUFFIX,doku.com
   - DOMAIN-SUFFIX,midtrans.com
   - DOMAIN-SUFFIX,xendit.co
+  - DOMAIN-SUFFIX,ottocash.id
+  - DOMAIN-SUFFIX,paydia.id
+  - DOMAIN-SUFFIX,netzme.id
+  - DOMAIN-SUFFIX,kaspro.id
+  - DOMAIN-SUFFIX,truemoney.co.id
+  - DOMAIN-SUFFIX,paytren.co.id
+  - DOMAIN-SUFFIX,yukk.co.id
+  - DOMAIN-SUFFIX,tripay.co.id
+  - DOMAIN-SUFFIX,duitku.com
+  - DOMAIN-SUFFIX,faspay.co.id
+  - DOMAIN-SUFFIX,ipaymu.com
+  - DOMAIN-SUFFIX,oyindonesia.com
