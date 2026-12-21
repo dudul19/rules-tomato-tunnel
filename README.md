@@ -14,7 +14,7 @@ works in any Clash-compatible client.
 | Name | File | What is in it | Entries | Use it as |
 |---|---|---|---|---|
 | Direct | [`direct.yaml`](rules/direct.yaml) | LAN and local addresses | 14 | Direct |
-| Bank | [`bank.yaml`](rules/bank.yaml) | Banks (Indonesia and Malaysia), e-wallets, paylater, investing, local services | ~230 | group Bank |
+| Bank | [`bank.yaml`](rules/bank.yaml) | Banks, e-wallets, paylater, investing, local services | ~230 | group Bank |
 | Block | [`block.yaml`](rules/block.yaml) | Ads and trackers (oisd big plus extras) | ~225k | Block |
 | Streaming | [`streaming.yaml`](rules/streaming.yaml) | YouTube, Netflix, TikTok, Spotify, live and video apps | ~400 | group Streaming |
 | Games | [`games.yaml`](rules/games.yaml) | Online games | ~1.6k | group Games |
